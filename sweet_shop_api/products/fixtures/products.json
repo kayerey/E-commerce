@@ -1,0 +1,22 @@
+[
+  {"model": "products.product", "pk": 1, "fields": {"name": "Chocolate Fudge Cake", "category": "Cakes", "description": "Rich chocolate cake with creamy fudge frosting.", "price": "450.00", "stock": 12}},
+  {"model": "products.product", "pk": 2, "fields": {"name": "Ube Cake", "category": "Cakes", "description": "Soft purple yam sponge cake with ube cream.", "price": "480.00", "stock": 15}},
+  {"model": "products.product", "pk": 3, "fields": {"name": "Strawberry Shortcake", "category": "Cakes", "description": "Vanilla sponge layered with cream and fresh strawberries.", "price": "420.00", "stock": 10}},
+  {"model": "products.product", "pk": 4, "fields": {"name": "Red Velvet Cake", "category": "Cakes", "description": "Moist red cake with cream cheese frosting.", "price": "500.00", "stock": 8}},
+  {"model": "products.product", "pk": 5, "fields": {"name": "Chocolate Chip Cookies", "category": "Cookies", "description": "Crunchy cookies loaded with chocolate chips.", "price": "120.00", "stock": 40}},
+  {"model": "products.product", "pk": 6, "fields": {"name": "Oatmeal Raisin Cookies", "category": "Cookies", "description": "Chewy oatmeal cookies with sweet raisins.", "price": "110.00", "stock": 35}},
+  {"model": "products.product", "pk": 7, "fields": {"name": "Butter Cookies", "category": "Cookies", "description": "Classic crisp cookies made with real butter.", "price": "100.00", "stock": 50}},
+  {"model": "products.product", "pk": 8, "fields": {"name": "Polvoron", "category": "Filipino Sweets", "description": "Crumbly milk candy wrapped in colorful paper.", "price": "80.00", "stock": 60}},
+  {"model": "products.product", "pk": 9, "fields": {"name": "Leche Flan", "category": "Filipino Sweets", "description": "Smooth caramel custard made with egg yolks.", "price": "150.00", "stock": 20}},
+  {"model": "products.product", "pk": 10, "fields": {"name": "Pastillas", "category": "Filipino Sweets", "description": "Soft milk candies rolled in sugar.", "price": "90.00", "stock": 45}},
+  {"model": "products.product", "pk": 11, "fields": {"name": "Dark Chocolate Bar", "category": "Chocolates", "description": "Bittersweet dark chocolate bar.", "price": "95.00", "stock": 30}},
+  {"model": "products.product", "pk": 12, "fields": {"name": "Milk Chocolate Truffles", "category": "Chocolates", "description": "Box of smooth truffles with a soft center.", "price": "220.00", "stock": 25}},
+  {"model": "products.product", "pk": 13, "fields": {"name": "Chocolate Hazelnut Spread", "category": "Chocolates", "description": "Creamy chocolate spread in a jar.", "price": "180.00", "stock": 22}},
+  {"model": "products.product", "pk": 14, "fields": {"name": "Gummy Bears", "category": "Candies", "description": "Fruity chewy gummy bears.", "price": "60.00", "stock": 80}},
+  {"model": "products.product", "pk": 15, "fields": {"name": "Rainbow Lollipops", "category": "Candies", "description": "Colorful swirl lollipops in assorted flavors.", "price": "25.00", "stock": 100}},
+  {"model": "products.product", "pk": 16, "fields": {"name": "Cotton Candy", "category": "Candies", "description": "Light and fluffy spun sugar.", "price": "50.00", "stock": 40}},
+  {"model": "products.product", "pk": 17, "fields": {"name": "Vanilla Ice Cream Tub", "category": "Ice Cream", "description": "Creamy vanilla ice cream in a family-size tub.", "price": "280.00", "stock": 18}},
+  {"model": "products.product", "pk": 18, "fields": {"name": "Mango Ice Cream Tub", "category": "Ice Cream", "description": "Sweet ice cream made with ripe mangoes.", "price": "290.00", "stock": 16}},
+  {"model": "products.product", "pk": 19, "fields": {"name": "Glazed Donut", "category": "Pastries", "description": "Soft fluffy donut with a sweet glaze.", "price": "35.00", "stock": 70}},
+  {"model": "products.product", "pk": 20, "fields": {"name": "Cinnamon Roll", "category": "Pastries", "description": "Warm roll with cinnamon sugar and icing.", "price": "85.00", "stock": 30}}
+]
